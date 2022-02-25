@@ -4,9 +4,9 @@
   "author": "Conner Bachmann <mail@conner-bachmann.de>",
   "private": false,
   "scripts": {
-    "dev": "nuxt",
-    "build": "nuxt generate",
-    "start": "nuxt start",
+    "dev": "node init && nuxt",
+    "build": "node init && nuxt generate",
+    "start": "node init && nuxt start",
     "generate": "nuxt generate"
   },
   "dependencies": {
